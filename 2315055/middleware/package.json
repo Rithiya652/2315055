@@ -1,0 +1,24 @@
+{
+  "name": "2315055",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rithiya652/2315055.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rithiya652/2315055/issues"
+  },
+  "homepage": "https://github.com/Rithiya652/2315055#readme",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "express": "^5.2.1"
+  }
+}
